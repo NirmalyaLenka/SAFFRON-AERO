@@ -20,7 +20,7 @@ For the standalone Wi-Fi/OLED build, start here:
 This sketch is maintained separately from the safety-locked PlatformIO reference firmware in `firmware/esp32_controller/`. **Do not mix their pin assignments or assume their safety behavior is identical.**
 
 | Measurement / control | Standalone sketch |
-|---|---|
+|---|---| 
 | **Chamber air temperature + RH** | DHT22 on GPIO 16 — primary temperature feedback for automatic control |
 | **Peltier cold-plate temperature** | DS18B20 on GPIO 4 — separate cold-plate reading/cutoff, not chamber temperature |
 | **Peltier driver control** | PWM signal on GPIO 25; connect only to a verified external driver |
