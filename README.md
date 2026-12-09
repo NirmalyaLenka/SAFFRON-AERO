@@ -217,8 +217,8 @@ The code and documentation are released under the MIT License, except for third-
 
 ## Maintenance & Audit
 
-- **Audit date:** 10 November 2026
-- **Documentation status:** README reviewed and audit record added on this date.
-- **Scope and evidence:** This is a documentation-level maintenance pass. It does not establish that source code compiles, dependencies are current, security has been tested, or runtime behavior has been verified.
-- **Code and tests:** No new functional code changes or test results are claimed by this README update. Run project-specific build, test, and security checks before relying on the project.
-- **Maintenance baseline:** Documentation status recorded through 10 November 2026; revisit setup instructions, dependencies, security, known limitations, and tests when the project changes.
+
+- **Audit date:** 9 December 2026
+- **Latest README commit reviewed:** `ed6132240481af185dd4fa24214d630131745f1f` (6 December 2026). The commit is present, but its diff was not returned by the connector.
+- **CI/status:** no push-triggered workflow run or commit status was returned for that commit; CI absence is not established.
+- **Verification:** no build, test, or hardware run was performed in this audit. This record does not claim runtime correctness.
