@@ -217,8 +217,7 @@ The code and documentation are released under the MIT License, except for third-
 
 ## Maintenance & Audit
 
-
-- **Audit date:** 9 December 2026
-- **Latest README commit reviewed:** `ed6132240481af185dd4fa24214d630131745f1f` (6 December 2026). The commit is present, but its diff was not returned by the connector.
-- **CI/status:** no push-triggered workflow run or commit status was returned for that commit; CI absence is not established.
-- **Verification:** no build, test, or hardware run was performed in this audit. This record does not claim runtime correctness.
+- **Audit date:** 12 December 2026
+- **Latest commit reviewed:** [`108d55a892bfc7485969c8bd55fd4d23b5f8b208`](https://github.com/NirmalyaLenka/SAFFRON-AERO/commit/108d55a892bfc7485969c8bd55fd4d23b5f8b208) (10 December 2026), which adds a file named `Picture of the safron bulbs in the chamber` without a file extension. GitHub's diff exposes only an empty line; the intended image content was not verified.
+- **CI/status:** no commit statuses or push-triggered workflow run were returned for that commit; this does not establish that CI is absent.
+- **Verification:** no build, test, or hardware run was performed in this audit. Manual hardware checks and biological trials remain outstanding. This record does not claim runtime correctness.
